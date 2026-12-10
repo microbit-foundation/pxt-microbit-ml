@@ -26,7 +26,7 @@
     "react-intl": "^6.6.8"
   },
   "devDependencies": {
-    "@microbit/eslint-config": "^0.2.1",
+    "@microbit/eslint-config": "^0.3.0",
     "@microbit/i18n-tools": "^0.2.2",
     "@types/node": "^22.1.0",
     "@types/react": "^18.3.3",
