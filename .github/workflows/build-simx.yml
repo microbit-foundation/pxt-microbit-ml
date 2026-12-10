@@ -5,6 +5,10 @@ on:
       - "simx/**"
     tags:
       - v**
+  pull_request:
+    paths:
+      - "simx/**"
+      - ".github/workflows/build-simx.yml"
 
   workflow_dispatch:
 
